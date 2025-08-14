@@ -1,0 +1,21 @@
+# Instagram Post Fetch Requirements
+# Bu dosya projenin çalışması için gerekli Python paketlerini içerir
+# Kurulum: pip install -r requirements.txt
+
+# Instagram API
+instagrapi>=2.0.0
+
+# Supabase veritabanı bağlantısı
+supabase>=2.0.0
+
+# WebSocket bağlantıları (Supabase için gerekli)
+websockets>=13.0
+
+# HTTP istekleri
+requests>=2.31.0
+
+# Resim işleme
+Pillow>=10.0.0
+
+# Async işlemler için (Supabase realtime için)
+asyncio
