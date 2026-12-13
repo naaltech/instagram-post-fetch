@@ -9,7 +9,7 @@ instagrapi>=2.0.0
 supabase>=2.0.0
 
 # WebSocket bağlantıları (Supabase için gerekli)
-websockets>=13.0
+websockets>=17.4
 
 # HTTP istekleri
 requests>=2.31.0
