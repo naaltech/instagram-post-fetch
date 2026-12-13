@@ -3,7 +3,7 @@
 # Kurulum: pip install -r requirements.txt
 
 # Instagram API
-instagrapi>=2.0.0
+instagrapi>=3.2.26
 
 # Supabase veritabanı bağlantısı
 supabase>=2.0.0
