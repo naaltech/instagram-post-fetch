@@ -12,7 +12,7 @@ supabase>=2.0.0
 websockets>=13.0
 
 # HTTP istekleri
-requests>=2.31.0
+requests>=2.34.2
 
 # Resim işleme
 Pillow>=10.0.0
