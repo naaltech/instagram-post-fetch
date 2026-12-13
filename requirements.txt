@@ -6,7 +6,7 @@
 instagrapi>=2.0.0
 
 # Supabase veritabanı bağlantısı
-supabase>=2.0.0
+supabase>=2.34.1
 
 # WebSocket bağlantıları (Supabase için gerekli)
 websockets>=13.0
